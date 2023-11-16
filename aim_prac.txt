@@ -1,0 +1,13 @@
+AIM TRAIN
+- Counter-strafe track & shoot: 5 min
+- Knife head tracking: 2 min
+- 180 counter strafe flicks: 10 min
+- Knife head tracking: 2 min
+- Single-bot flicks: 5 min
+- 2-bot spray transfer: 5 min
+- Knife head tracking: 2 min
+
+ADVANCED
+- Diagonal counter-strafe 180 flicks: 10 mins
+
+- Left-to-right mousepad flicks: 5 mins
